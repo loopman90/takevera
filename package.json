@@ -63,7 +63,7 @@
   "author": "Takevera contributors",
   "dependencies": {
     "@hocuspocus/provider": "^4.8.0",
-    "@hocuspocus/server": "^4.8.0",
+    "@hocuspocus/server": "^4.9.0",
     "pdfjs-dist": "6.4.299",
     "y-indexeddb": "^9.0.12",
     "yjs": "^13.6.33"
